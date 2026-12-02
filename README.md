@@ -34,18 +34,16 @@ pip install -r requirements.txt
 5. 运行完成后，所有生成的结果图将保存在 `outputs/` 文件夹中
 ## 文件目录结构
 
-```
-project2-visualization-student/
-├── data/                  # 数据集与训练状态文件
-│   ├── iris.data          # Iris 原始数据集
-│   ├── learning_states.npz # 训练过程权重快照（扩展任务用）
-│   └── learning_history.csv # 训练精度曲线数据
-├── outputs/               # 运行后自动生成，存放结果图
-├── tasks.py               # 四个核心可视化任务的实现代码，含逐行注释
-├── main.py                # 主程序：数据加载、模型训练、批量调用绘图
-├── requirements.txt       # 依赖库清单
-└── README.md              # 项目说明文档
-```
+
+
+| 文件名 | 说明 |
+| --- | --- |
+| `logistic_regions.png` | 逻辑回归分类区域与真实样本分布图 |
+| `logistic_probabilities.png` | 逻辑回归三类概率热力图（三面板） |
+| `forest_regions.png` | 随机森林分类区域与真实样本分布图 |
+| `forest_probabilities.png` | 随机森林三类概率热力图（三面板） |
+| `boundary_3d.png` | 三维 0.5 决策平面示意图 |
+| `probability_3d.png` | 三维空间概率分布探针图 |
 
 ## 实验任务说明
 
@@ -70,7 +68,6 @@ project2-visualization-student/
 
 运行成功后将生成 6 张核心结果图：
 
-表格
 
 | 文件名 | 说明 |
 | --- | --- |
